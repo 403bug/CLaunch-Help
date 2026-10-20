@@ -70,6 +70,10 @@
 		<param name="Local" value="useSubmenu.htm">
 		</OBJECT>
 	<LI> <OBJECT type="text/sitemap">
+		<param name="Name" value="Primary Item">
+		<param name="Local" value="useSubmenu.htm#primary_item">
+		</OBJECT>
+	<LI> <OBJECT type="text/sitemap">
 		<param name="Name" value="Moving Items">
 		<param name="Local" value="useMoveItem.htm">
 		</OBJECT>
